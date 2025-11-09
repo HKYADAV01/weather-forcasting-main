@@ -1,0 +1,88 @@
+/* style.css - Improved for Google Weather Aesthetic */
+
+html {
+    font-size: 14px;
+}
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.container {
+    max-width: 960px;
+}
+
+.pricing-header {
+    max-width: 700px;
+}
+
+/* --- Google-Style Changes --- */
+
+/* General Card Appearance: Rounded, minimal shadow, no explicit border on the body */
+.card {
+    border: none;
+    border-radius: 16px; /* Highly rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    overflow: hidden; /* Ensures child elements respect border-radius */
+}
+
+/* Header Bar: Cleaned up primary color bar */
+.card-header {
+    background-color: var(--bs-primary) !important; /* Ensure primary color */
+    border-bottom: none !important;
+    padding: 1rem;
+}
+
+/* Main Temperature: Very large font, light gray text for secondary info */
+#main-card-temp {
+    font-size: 5rem; /* Even larger font for temperature */
+    line-height: 1.2;
+    font-weight: 300; /* Light weight for a modern look */
+    margin-bottom: 0.5rem !important;
+}
+
+/* The weather condition text is styled to be prominent */
+#main-card-condition {
+    font-size: 1.5rem;
+    font-weight: 500;
+    display: block; /* Ensures it sits on its own line */
+    margin-bottom: 1rem;
+}
+
+/* Details Section: Clear, non-list, two-column layout */
+.weather-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns */
+    gap: 10px;
+    text-align: left;
+    margin-top: 1.5rem;
+    padding: 0 20px;
+}
+
+.detail-item {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1rem;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item strong {
+    font-weight: 600;
+    color: #495057; /* Darker gray for labels */
+}
+
+/* Override previous list styling to clean up old layout */
+.card-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.card-body ul li {
+    padding: 0;
+    text-align: center;
+    margin-left: 0; 
+}
